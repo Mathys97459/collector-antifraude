@@ -53,3 +53,9 @@ logging:
   structured:
     format:
       console: ${LOG_FORMAT:ecs}
+
+antifraude:
+  seuils:
+    hausse-max-pourcent: 50
+    baisse-max-pourcent: 70
+    changements-max-par-heure: 3
