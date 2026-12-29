@@ -10,7 +10,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "analyse")
+@Table(name = "analyse_prix")
 public class Analyse {
 
     @Id
